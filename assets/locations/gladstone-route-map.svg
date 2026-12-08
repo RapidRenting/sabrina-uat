@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="850" style="width:min(680px,100vw,80vh);height:auto" viewBox="0 0 340 425" role="img" aria-labelledby="t" font-family="Figtree,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#2e2632">
+<title id="t">The way in at 481 Gladstone Avenue: from the street, walk past the purple sign, up the driveway beside the house, around the end of the porch at the back, up the steps and along the porch to my door.</title>
+<defs><clipPath id="c"><rect width="340" height="425" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="340" height="425" fill="#fff6ea"/>
+<rect x="10" y="40" width="48" height="278" rx="12" fill="#ebe4ec"/>
+<path d="M66 336V36q0-10 10-10h40q10 0 10 10v300z" fill="#e6ddd0"/>
+<rect y="336" width="340" height="16" fill="#efe6da"/>
+<rect y="352" width="340" height="73" fill="#d9e4ec"/>
+<path d="M148 296q-12 0-12-12V182q0-12 12-12h28V72q0-12 12-12h100q12 0 12 12v212q0 12-12 12z" fill="#e8d9ea" stroke="#7d5f80" stroke-width="1.5"/>
+<rect x="141" y="104" width="34" height="64" rx="4" fill="#fffaf3" stroke="#315471" stroke-width="2"/>
+<g fill="#fffaf3" stroke="#315471" stroke-width="2"><rect x="145" y="72" width="26" height="12" rx="2"/><rect x="145" y="84" width="26" height="10" rx="2"/><rect x="145" y="94" width="26" height="10" rx="2"/></g>
+<rect x="173" y="145" width="6" height="24" rx="2" fill="#315471"/>
+<text x="235" y="246" text-anchor="middle" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="34" fill="#5b3a5d">481</text>
+<text x="238" y="161" text-anchor="middle" font-weight="700" font-size="16" fill="#5b3a5d">My door</text>
+<text x="160" y="46" text-anchor="middle">Steps</text>
+<text transform="translate(88 214) rotate(-90)" text-anchor="middle" fill="#4a4050">Driveway</text>
+<path d="M163 323v13" stroke="#3f2841" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="150" y="306" width="26" height="17" rx="3" fill="#5b3a5d"/>
+<path d="M169 314.5h-12m3-3-3 3 3 3" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="184" y="320">Purple sign</text>
+<text x="170" y="388" text-anchor="middle" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="21" fill="#26445c">Gladstone Avenue</text>
+<text x="12" y="413" fill="#4a4050">toward Lyon Street</text>
+<text x="328" y="413" text-anchor="end" fill="#4a4050">toward Kent Street</text>
+<path d="M236 344H120q-12 0-12-12V70q0-12 12-12h25q12 0 12 12v76q0 11 6 11" fill="none" stroke="#c0392f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 149l12 8-12 8z" fill="#c0392f" stroke="#c0392f" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="236" cy="344" r="6.5" fill="#fff" stroke="#c0392f" stroke-width="3.5"/>
+<text x="250" y="349" font-weight="700" fill="#a3302a">Start</text>
+</g>
+</svg>
