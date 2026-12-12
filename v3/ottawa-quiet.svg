@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 604" fill="#d0bcd4">
+  <title>Ottawa across the river</title>
+  <defs>
+    <g id="spruce">
+      <path d="M0-78C-1-70-4-60-9-55L-5-56Q-7-50-12-46L-8-47Q-9-43-15-37L-9-38Q-12-31-18-27L-12-28Q-15-21-21-18L-13-19Q-15-12-24-7Q-10-5-2-9L-2 0H2L2-8Q14-4 22-7Q16-13 12-19L19-16Q12-25 11-29L16-28Q10-34 8-39L14-37Q8-44 7-49L11-47Q6-53 4-57L8-56Q3-65 0-78Z"/>
+    </g>
+    <path id="elm" d="M-9-15Q-26-10-30-24Q-43-27-38-42Q-41-50-30-56Q-30-66-18-68Q-12-81-1-75Q7-80 15-71Q30-73 29-61Q44-57 38-43Q48-24 29-23Q26-9 10-15Z"/>
+    <g id="pines">
+      <use href="#spruce" x="0" y="-3" transform="scale(.73)"/>
+      <use href="#spruce" x="19"/>
+      <use href="#spruce" transform="translate(37) scale(.6)"/>
+      <use href="#spruce" transform="translate(50) scale(.92)"/>
+      <use href="#spruce" transform="translate(71) scale(.72)"/>
+    </g>
+    <path id="wing" d="M0 0L13-40H116L129 0ZM0 0H129V62H0ZM16-36l4-15 4 15Z"/>
+    <path id="turret" d="M-21 0H21V102H-21ZM-25 0Q-9-24 0-82Q8-24 25 0ZM-3-62L0-91L3-62Z"/>
+  </defs>
+  <g transform="translate(0 110)">
+    <g fill="#f3ebf4">
+      <circle cx="1392" cy="155" r="135"/>
+      <path d="M0 132Q24 112 60 126Q87 77 153 88Q213 47 251 118Q319 101 346 151Q388 136 428 165H0ZM1121 213Q1144 192 1194 194Q1226 133 1299 159Q1323 118 1369 127Q1386 86 1450 112Q1517 70 1544 116Q1589 107 1600 119V214Z"/>
+    </g>
+    <path fill="#d3dfeb" d="M0 165Q127 121 248 190T470 246Q556 247 594 316H0ZM1600 155Q1480 152 1413 213Q1340 178 1240 217C1112 263 1090 287 1036 304H1600Z"/>
+    <path d="M0 310V182H57V156H78V208H130V176H158V215H178V199H239V178H257V207H266V179H294V221H342V212H372V223H389V183H397V176H418V182H428V252H462V243H482V261H527V281H579V293V313ZM1600 314V214H1414V227H1297V214H1270V241H1243V225H1218V184H1185V241H1171V212H1119V258H1090V240H1074V279H1009V300V317Z"/>
+    <g>
+      <use href="#wing" x="2" y="212"/><use href="#wing" x="184" y="214"/>
+      <use href="#wing" transform="translate(280 233) scale(.7)"/>
+      <path d="M-12 260V194L2 147L16 194V260M69 260V197L79 156L90 197V260M255 260V207L266 158L277 207V260M112 274L117 222L122 207V137H186V208L191 224L198 274ZM124 134V91H184V134ZM128 96L138 83L154 24L171 83L180 96ZM155 4C166-1 172 11 187 6L186 18C174 24 165 12 155 17ZM153 30V3H155V30ZM119 92L124 68L129 92ZM179 92L184 68L189 92Z"/>
+      <circle cx="154" cy="112" r="16" fill="#f3ebf4"/>
+      <path d="M154 102V112L163 116" fill="none" stroke="#d0bcd4" stroke-linecap="round" stroke-width="3"/>
+    </g>
+    <g>
+      <path d="M1262 245L1311 202L1340 218L1353 152H1461L1497 192L1557 157L1605 190V283H1262ZM1305 202L1329 146L1351 177L1367 110H1453L1472 180L1514 126H1580L1610 206ZM1397 114V98H1412V114M1427 114V93H1439V114M1532 138V108H1545V138"/>
+      <use href="#turret" transform="translate(1297 227) scale(.63)"/>
+      <use href="#turret" transform="translate(1344 180) scale(.94)"/>
+      <use href="#turret" transform="translate(1470 169) scale(1.23)"/>
+      <use href="#turret" transform="translate(1523 203) scale(.87)"/>
+      <use href="#turret" transform="translate(1591 170) scale(.94)"/>
+    </g>
+    <g fill="#d3dfeb">
+      <use href="#pines" transform="translate(339 288) scale(.8)"/><use href="#pines" transform="translate(412 302) scale(.68)"/>
+    <use href="#pines" transform="translate(455 304) scale(.55)"/><use href="#pines" transform="translate(499 311) scale(.39)"/>
+    <use href="#pines" transform="translate(1080 313) scale(.49)"/><use href="#pines" transform="translate(1130 306) scale(.73)"/>
+    <use href="#pines" transform="translate(1200 302) scale(.61)"/>
+      <use href="#elm" transform="translate(37 276) scale(1.34)"/><use href="#elm" x="87" y="275"/>
+    <use href="#elm" transform="translate(130 290) scale(.82)"/><use href="#elm" transform="translate(214 282) scale(.79)"/>
+    <use href="#pines" transform="translate(268 302) scale(1.18)"/><use href="#elm" x="372" y="311"/>
+    <use href="#pines" transform="translate(399 322) scale(.64)"/>
+    <use href="#elm" transform="translate(1208 327) scale(.92)"/><use href="#pines" transform="translate(1225 305) scale(1.1)"/>
+    <use href="#elm" x="1331" y="299"/><use href="#elm" transform="translate(1376 297) scale(.88)"/>
+    <use href="#elm" transform="translate(1485 284) scale(.9)"/><use href="#pines" transform="translate(1520 279) scale(1.1)"/>
+      <path d="M0 231Q87 223 173 261T343 291Q408 305 486 329L584 348H0ZM1600 240Q1543 209 1455 264Q1401 289 1362 277Q1285 266 1236 304T1004 345H1600Z"/>
+    </g>
+    <g fill="#e3ebf3">
+      <path d="M0 336Q153 359 304 345L538 349L401 359L447 364L256 368L287 376L82 390L0 386ZM1600 331Q1469 344 1356 340L1056 349L1232 355L1164 361L1443 365L1331 381L1600 394Z"/>
+      <path d="M0 338H584Q564 349 482 348H0ZM1600 338H1008L1034 350H1600Z"/>
+    </g>
+    <g transform="translate(1018 311) scale(.87 .8)">
+      <path d="M0 2H306V43H283C283 3 219 3 219 43H190C190 3 126 3 126 43H97C97 3 33 3 33 43H0Z"/>
+      <path d="M0-10H306V-3H0Z"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-width="3">
+      <path stroke="#e3ebf3" d="M0 371H116M145 377H225M241 361H288M157 397H239M331 390H369M401 364H513M290 416H405M433 383H478M1504 361H1600M1390 374H1504M1198 378H1337M1373 397H1545M1267 406H1342M1157 388H1271M1505 423H1600"/>
+      <path stroke="#d0bcd4" d="M0 11Q10 9 17 17Q20 6 33 5M47 5Q53 4 58 9Q62 2 68 1M58 28Q65 25 71 32Q75 26 82 27" transform="translate(277 41)"/>
+      <path stroke="#d0bcd4" d="M0 11Q10 9 17 17Q20 6 33 5M47 5Q53 4 58 9Q62 2 68 1M58 28Q65 25 71 32Q75 26 82 27" transform="translate(1256 74) scale(-.83 .83)"/>
+    </g>
+  </g>
+</svg>
